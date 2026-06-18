@@ -1,0 +1,12 @@
+.env
+.conda/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pycache/
+.matplotlib/
+.DS_Store
+outputs/*
+!outputs/.gitkeep
